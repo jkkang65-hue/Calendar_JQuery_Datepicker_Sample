@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<script src="./mootools/mootools-core.js" type="text/javascript"></script>
+<script src="./mootools/mootools-more.js" type="text/javascript"></script>
+
+<script src="./source/Locale.en-US.DatePicker.js" type="text/javascript"></script> 
+<script src="./source/Picker.js" type="text/javascript"></script> 
+<script src="./source/Picker.Attach.js" type="text/javascript"></script> 
+<script src="./source/Picker.Date.js" type="text/javascript"></script> 
+
+<link href="style.css" rel="stylesheet" />
+<link  href="./source/datepicker.css" rel="stylesheet" type="text/css" media="screen" />
+	
+
+<style type='text/css'>
+	input.date {
+		width: 150px;
+		color: #000;
+	}
+</style>
+
+<!-- <script type='text/javascript' src='./datepicker.js'></script> -->
+
+<script type='text/javascript'>
+	window.addEvent('load', function() {
+		//new DatePicker('.demo_vista', { pickerClass: 'datepicker_vista' });
+		//new DatePicker('.demo_dashboard', { pickerClass: 'datepicker_dashboard' });
+		//new DatePicker('.demo_jqui', { pickerClass: 'datepicker_jqui', positionOffset: { x: 0, y: 5 } });
+		new DatePicker('.demo', { positionOffset: { x: 0, y: 5 }});
+		//new Picker.Date('default');
+	});
+</script>
+
+
+</head>
+
+
+<body>
+
+<label>Datepicker basic (CSS only):</label>
+<input type="text" value="11/04/2016" id="default">
+
+
+</body>
+</html>

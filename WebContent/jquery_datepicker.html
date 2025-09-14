@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <title>jQuery UI Datepicker functionality</title>
+
+<!-- 	<link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css"> -->
+<!-- 	<link rel="stylesheet" href="./resources/jquery-ui-1.12.0.custom/jquery-ui-theme.css"> -->
+
+
+
+
+
+	<link rel="stylesheet" href="/Calendar_JQuery_Datepicker_Sample/resources/jquery-ui-themes-1.12.0/themes/base/jquery-ui.css">	
+	<script src="/Calendar_JQuery_Datepicker_Sample/resources/jquery-ui-1.12.0.custom/external/jquery/jquery.js"></script>
+	<script src="/Calendar_JQuery_Datepicker_Sample/resources/jquery-ui-1.12.0.custom/jquery-ui.js"></script>
+
+
+
+<!-- 	<script src="//code.jquery.com/jquery-1.10.2.js"></script> -->
+<!-- 	<script src="//code.jquery.com/ui/1.11.4/jquery-ui.js"></script> -->
+<!--   <link rel="stylesheet" href="./resources/demos/style.css"> -->
+
+
+<!-- 	<link rel="stylesheet" href="http://jqueryui.com/resources/demos/style.css"> -->
+
+<!-- datepicker css -->
+<style>
+.ui-datepicker { font-size: 12px; width: 180px; }
+.ui-datepicker select.ui-datepicker-month { width: 35%; font-size: 11px; }
+.ui-datepicker select.ui-datepicker-year { width: 45%; font-size: 11px; }
+.ui-datepicker .ui-datepicker-buttonpane { height: 10; }
+.ui-datepicker button.ui-datepicker-current { heihgt: 20; font-size: 11px; }
+.ui-datepicker button.ui-datepicker-close { heihgt: 20; font-size: 11px; }
+</style>
+
+<style>
+/* This is the style for the trigger icon. The margin-bottom value causes the icon to shift down to center it. */
+.ui-datepicker-trigger {
+	vertical-align: middle;
+/* 	margin-left:1px; */
+/* 	margin-top: 8px; */
+/* 	margin-bottom: -3px; */
+}
+</style>
+
+
+<!-- Javascript -->
+<script>
+	$(function()
+	{
+		$("#datepicker").datepicker(
+		{
+			//appendText : "(yy-mm-dd)",
+			showOn: 'button',					// 우측에 달력 icon 보여주기 (button, both로 해야 나옮)
+//			buttonImage: '.ui-icon-calendar',
+// 			icons: {
+// 				primary: 'ui-icon-calendar'
+// 			},
+//  			buttonImage: 'images/calendar.gif',
+ 			buttonImage: 'images/calendar-blue.png', 			
+ 			
+			buttonImageOnly: true,				// 입력박스뒤에 달력 icon만 표시한다. ('...' 생략)
+												// false로 하면 아이콘뒤에 버튼이 보인다.
+			changeYear: true,
+			dateFormat : "yy-mm-dd",	// default : mm/dd/yy
+			yearRange: "1950:2020",
+			//dayNames : [ '일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일' ]
+			dayNamesMin : [ '일', '월', '화', '수', '목', '금', '토' ]
+			//altField : "#datepicker",
+			//altFormat : "DD, d MM, yy"
+		});
+	});
+	
+//  	$('img.ui-datepicker-trigger').attr('align', 'absmiddle'); // css 문제가 있는경우 일부 위치 조절 :)
+
+//  class="ui-icon ui-icon-calendar"
+
+//  	$('button.ui-datepicker-trigger').attr('buttonImage', 'ui-icon ui-icon-calendar'); // css 문제가 있는경우 일부 위치 조절 :)
+// 	$('button.ui-datepicker-trigger').addClass('ui-icon ui-icon-calendar'); // css 문제가 있는경우 일부 위치 조절 :)
+
+// 	$('button.ui-datepicker-trigger).button({
+// 	icon: "ui-icon-calendar",
+// 	showLabel: false
+// });
+	
+// 	$(‘button.ui-datepicker-trigger’).button({
+//  label: ‘semanal’,
+// icons: {
+//  primary: ‘ui-icon-calendar’,
+// secondary: ‘ui-icon-triangle-1-s’
+// }
+//  });
+ 
+
+
+
+
+
+	
+
+// 	jQuery(function($) {
+// 		$.datepicker.regional['ko'] = {
+// 			closeText : '닫기',
+// 			prevText : '이전달',
+// 			nextText : '다음달',
+// 			currentText : '오늘',
+// 			monthNames : [ '1월', '2월', '3월', '4월', '5월', '6월',
+// 			'7월', '8월', '9월', '10월', '11월', '12월' ],
+// 			monthNamesShort : [ '1월', '2월', '3월', '4월', '5월', '6월',
+// 			'7월', '8월', '9월', '10월', '11월', '12월' ],
+// 			dayNames : [ '일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일' ],
+// 			dayNamesShort : [ '일', '월', '화', '수', '목', '금', '토' ],
+// 			dayNamesMin : [ '일', '월', '화', '수', '목', '금', '토' ],
+// 			weekHeader : 'Wk',
+// 			dateFormat : 'yy-mm-dd',
+// 			firstDay : 0,
+// 			isRTL : false,
+// 			showMonthAfterYear : true,
+// 			yearSuffix : '년'
+// 		};
+
+// 		$.datepicker.setDefaults($.datepicker.regional['ko']);
+// 	});
+</script>
+
+</head>
+   <body>
+   
+      <!-- HTML --> 
+      <p>Enter Date: <input type="text" id="datepicker"></p>
+      <br>
+      <span class="ui-icon ui-icon-calendar"></span>
+      
+   </body>
+</html>

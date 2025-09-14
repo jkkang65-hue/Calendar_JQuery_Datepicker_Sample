@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<link rel='stylesheet' type='text/css' href='./css/monkey.css?1242375705' />
+<link rel='stylesheet' type='text/css' href='./moo/datepicker.css?1242375713' />
+
+<script type='text/javascript' src='./mootools/mootools-core.js'></script>
+<script type='text/javascript' src='./mootools/mootools-more.js'></script>
+<script type='text/javascript' src='./mootools/monkey.js'></script>
+<!-- ,js/tooltipinside.js&amp;m=4969502850'></script> -->
+
+</head>
+
+
+<body>
+
+<label>Datepicker basic (CSS only):</label>
+<input name='date_B' type='text' value='' class='date demo' />
+
+<style type='text/css'>input.date {
+	width: 150px;
+	color: #000;
+}</style>
+
+
+<script type='text/javascript'>window.addEvent('load', function() {
+	new DatePicker('.demo_vista', { pickerClass: 'datepicker_vista' });
+	new DatePicker('.demo_dashboard', { pickerClass: 'datepicker_dashboard' });
+	new DatePicker('.demo_jqui', { pickerClass: 'datepicker_jqui', positionOffset: { x: 0, y: 5 } });
+	new DatePicker('.demo', { positionOffset: { x: 0, y: 5 }});
+});</script>
+<br/>
+
+
+
+</body>
+</html>
